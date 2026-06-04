@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "macos-updates-design-system-mpzl2egg",
+  "title": "macOS Updates Design System",
+  "version": "0.1.0",
+  "description": "Reusable Open Design package for `macOS Updates`, a safety-first macOS cleanup and maintenance product backed by the `macOS_cleanup` source repository. This workspace uses the linked local source evidence under `context/",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

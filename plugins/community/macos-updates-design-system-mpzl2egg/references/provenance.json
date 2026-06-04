@@ -1,0 +1,47 @@
+{
+  "candidateId": "42ce2982-2b49-4337-873f-76a3001aa62b",
+  "projectId": "ds-in-design-system-folder-you-design-system",
+  "runId": "4541bfe0-22ae-4fc4-8528-cb417687f2de",
+  "conversationId": "5631cfb5-34e5-4d9a-8c42-46e1e9cb7db0",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, assets/README.md after a successful run.",
+    "detectedAt": 1780581627088
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 8816,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4839,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2877,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9520,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "assets/README.md",
+      "label": "assets/README.md",
+      "size": 942,
+      "copied": true
+    }
+  ]
+}
